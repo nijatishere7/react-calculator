@@ -1,42 +1,55 @@
-🧮 Modern React Calculator
-Bu layihə, React.js və Tailwind CSS istifadə edilərək hazırlanmış, müasir dizayna və funksionallığa malik bir kalkulyator tətbiqidir. Tətbiq həm riyazi hesablamaları yerinə yetirir, həm də istifadəçi dostu interfeys təqdim edir.
+# React Calculator
 
-🔥 Xüsusiyyətlər
-Riyazi Əməliyyatlar: Toplama, çıxma, vurma və bölmə.
+Calculator app with basic arithmetic, percent, backspace and clear, built with React and Tailwind CSS.
 
-Faiz Hesablama: Daxil edilən ədədin faiz dəyərini dərhal hesablamaq imkanı.
+## Project Overview
 
-Dinamik Ekran: Yazılan rəqəmlərin və nəticələrin real vaxtda göstərilməsi.
+**React Calculator** is a single-screen calculator with a dark keypad. Users build an expression with digits and operators, then get the result with `=`; `AC` clears and the backspace key removes the last character.
 
-Backspace (Silmə): Səhv yazılan sonuncu simvolu silmək üçün Lucide-React ikonlu silmə düyməsi.
+This project was designed and developed end-to-end, including the keypad layout, the expression parser and the result logic.
 
-Responsive Dizayn: Tailwind CSS ilə hazırlanmış, hər növ ekrana uyğun (responsive) və qaranlıq rejimli (dark mode) interfeys.
+## Tech Stack
 
-Xəta İdarəetməsi: Yanlış riyazi ifadələr zamanı "Error" mesajının göstərilməsi.
+### Frontend
+- React 19
+- Vite
+- Tailwind CSS v4
+- Lucide React
 
-🛠 Texnologiyalar
-React.js: Komponent əsaslı struktur üçün.
+### Hosting
+- Vercel
 
-Tailwind CSS: Stil və dizayn üçün (Utility-first CSS).
+## How It Works
 
-Lucide React: Vizual ikonlar üçün.
+1. Each key appends its value to the expression stored in React state.
+2. On `=`, the expression is split into numbers and operators and evaluated from left to right (no operator precedence).
+3. A trailing `%` divides the number by 100.
 
-JavaScript (ES6+): Hesablama məntiqləri və massiv manipulyasiyaları üçün.
+## Platform Features
 
-📂 Kodun Strukturu
-useState: Kalkulyatorun ekranındakı dəyəri (input) idarə etmək üçün istifadə olunub.
+### Calculator
+- Addition, subtraction, multiplication, division
+- Percent and decimal point
+- Backspace and all-clear (`AC`)
 
-handleResult: Daxil edilən string ifadəni ("10+5*2") parçalayaraq riyazi ardıcıllıqla hesablayan əsas funksiya.
+### Interface
+- Dark theme with highlighted operator keys
+- Large display that keeps the full expression
 
-handleClick: Düymələrə basıldıqda rəqəm və operatorları ekrana yazdırır.
+## Main Pages
 
-Tailwind Grid: Düymələrin 4 sütunlu səliqəli düzülüşü üçün grid-cols-4 strukturundan istifadə edilib.
+### App
+- `/` — Calculator
 
-🎨 Dizayn Detalları
-Arxa fon: #afddff (Açıq mavi)
+## Quick Start
 
-Kalkulyator Gövdəsi: #222831 (Tünd boz/qara)
+Requires **Node.js 20+**.
 
-Operator Düymələri: #FF9F0A (Narıncı - Apple stilində)
+```powershell
+npm install
+npm run dev              # http://localhost:5173
+```
 
-Rəqəm Düymələri: #393e46 (Göyümtül boz)
+## Author
+
+**Nijat Allahverdiyev** — Full Stack Developer
